@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shaale-Vikas</string>
+    <string name="needs_dashboard">Needs Dashboard</string>
+    <string name="donor_hall">Donor Hall of Fame</string>
+    <string name="impact_photos">Impact Photos</string>
+    <string name="school_name">School Name</string>
+    <string name="priority">Priority</string>
+    <string name="donate">Pledge Support</string>
+</resources>
